@@ -4,178 +4,191 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TEMANWEB – Jasa Pembuatan Website</title>
-<meta name="claude:search" content="Landing page TEMANWEB, jasa pembuatan website di Indonesia. Menampilkan logo TW biru dan daftar harga: web ucapan mulai 50 ribu, web UMKM 500 ribu, web custom personal brand atau portofolio harga dibicarakan. Tampilan gelap futuristik dengan animasi dan tombol order via WhatsApp.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<meta name="claude:search" content="Halaman harga TEMANWEB, jasa pembuatan website di Indonesia. Tema gelap dengan logo TW biru, tiga paket bergambar ilustrasi: web ucapan mulai 50 ribu, web UMKM pro 500 ribu, web custom personal brand dan portofolio harga dibicarakan. Latar grid dan cahaya bergerak, tombol pesan via WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
 <style>
-:root{--bg:#050b1f;--bg2:#0a1640;--text:#f2f6ff;--muted:#9fb0d6;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--blue:#0f5af5;--cyan:#27d3ff;--pink:#ff5ca8;--gold:#ffc83d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef3ff;--bg2:#dbe6ff;--text:#0b1636;--muted:#4a5a85;--card:rgba(255,255,255,.7);--line:rgba(15,90,245,.2);color-scheme:light}}
+:root{--bg:#050816;--card:#0c1330;--line:#1e2a5a;--ink:#f2f5ff;--muted:#8d9ac8;--blue:#0f5af5;--hot:#ffe14d;--grid:rgba(90,130,255,.13);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef2ff;--card:#fff;--line:#d5ddf7;--ink:#0a1230;--muted:#55608a;--grid:rgba(15,90,245,.1);color-scheme:light}}
 :root[data-theme="dark"]{color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*{box-sizing:border-box;margin:0}
-body{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;position:relative}
-.bg{position:fixed;inset:0;z-index:0;background:linear-gradient(130deg,var(--bg),var(--bg2),#0b2a7a,var(--bg));background-size:300% 300%;animation:flow 14s ease infinite}
-@keyframes flow{50%{background-position:100% 50%}}
-.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.5;z-index:0;animation:drift 16s ease-in-out infinite}
-.b1{width:380px;height:380px;background:var(--blue);top:-80px;left:-80px}
-.b2{width:320px;height:320px;background:var(--pink);bottom:-60px;right:-60px;animation-delay:-5s;opacity:.35}
-.b3{width:260px;height:260px;background:var(--cyan);top:45%;left:55%;animation-delay:-9s;opacity:.3}
-@keyframes drift{50%{transform:translate(60px,-50px) scale(1.15)}}
-.grid{position:fixed;inset:0;z-index:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.25;mask-image:radial-gradient(ellipse at center,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 20%,transparent 75%);animation:gridmove 8s linear infinite}
-@keyframes gridmove{to{background-position:48px 48px}}
-canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
-main{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:36px 20px 110px}
-.hero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:34px}
-.logo{width:112px;height:112px;position:relative;animation:float 4s ease-in-out infinite}
-.logo::before,.logo::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid var(--cyan);opacity:0;animation:ping 3s ease-out infinite}
-.logo::after{animation-delay:1.5s}
-.logo svg{width:100%;height:100%;filter:drop-shadow(0 0 22px rgba(39,140,255,.8))}
-@keyframes float{50%{transform:translateY(-12px)}}
-@keyframes ping{0%{transform:scale(.9);opacity:.8}100%{transform:scale(1.7);opacity:0}}
-.logo path.w{stroke-dasharray:140;stroke-dashoffset:140;animation:draw 1.8s .3s ease forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-h1{font-size:clamp(2rem,7vw,3.6rem);font-weight:800;letter-spacing:.04em;background:linear-gradient(90deg,#fff,var(--cyan),#fff,var(--blue));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
-@keyframes shine{to{background-position:-250% 0}}
-.tag{color:var(--muted);font-size:clamp(.95rem,2.6vw,1.1rem)}
-.tag b{color:var(--text)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;align-items:stretch;perspective:1000px}
-.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 24px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;flex-direction:column;gap:14px;opacity:0;transform:translateY(40px);animation:up .8s ease forwards;transition:transform .15s,box-shadow .3s;overflow:hidden}
-.card:nth-child(1){animation-delay:.2s}.card:nth-child(2){animation-delay:.4s}.card:nth-child(3){animation-delay:.6s}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;overflow-x:hidden;position:relative}
+.grid{position:fixed;inset:0;z-index:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000,transparent);-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000,transparent);animation:gm 10s linear infinite}
+@keyframes gm{to{background-position:56px 56px}}
+.glow{position:fixed;z-index:0;border-radius:50%;filter:blur(90px);background:var(--blue);opacity:.38;animation:dr 18s ease-in-out infinite}
+.g1{width:520px;height:520px;top:-200px;left:10%}
+.g2{width:420px;height:420px;bottom:-160px;right:5%;animation-delay:-8s;opacity:.28}
+@keyframes dr{50%{transform:translate(80px,50px) scale(1.2)}}
+.spot{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(420px circle at var(--x,50%) var(--y,30%),rgba(80,140,255,.16),transparent 70%)}
+.page{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:22px 22px 50px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lg{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo{width:54px;height:54px;flex:none;filter:drop-shadow(0 0 16px rgba(15,90,245,.7));animation:bob 5s ease-in-out infinite}
+.logo svg{width:100%;height:100%;overflow:visible}
+.logo .t{stroke-dasharray:60;stroke-dashoffset:60;animation:dw 1s .1s cubic-bezier(.6,0,.2,1) forwards}
+.logo .w{stroke-dasharray:150;stroke-dashoffset:150;animation:dw 1.5s .4s cubic-bezier(.6,0,.2,1) forwards}
+.logo .rg{transform-origin:50px 50px;animation:rt 16s linear infinite}
+@keyframes dw{to{stroke-dashoffset:0}}@keyframes rt{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-4px)}}
+.wm{font-size:1.7rem;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.wm b{color:#4f8cff}
+.nb{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--ink);padding:11px 18px;border:1px solid var(--line);border-radius:99px;transition:all .25s}
+.nb:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.nb i{width:8px;height:8px;border-radius:50%;background:#2ee66b;animation:ps 1.8s infinite}
+@keyframes ps{0%{box-shadow:0 0 0 0 rgba(46,230,107,.7)}100%{box-shadow:0 0 0 9px transparent}}
+.hd{text-align:center;margin:30px 0 28px}
+.hd h1{font-size:clamp(2.1rem,5.6vw,3.8rem);font-weight:800;letter-spacing:-.03em;line-height:1;overflow:hidden;padding-bottom:6px}
+.hd h1 span{display:inline-block;transform:translateY(110%);animation:rs .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hd h1 em{font-style:normal;background:linear-gradient(90deg,#4f8cff,#9ec0ff,#4f8cff);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rs .9s .1s cubic-bezier(.2,.8,.2,1) forwards,sh 4s linear infinite}
+@keyframes rs{to{transform:none}}@keyframes sh{to{background-position:-200% 0}}
+.hd p{color:var(--muted);margin-top:10px;font-size:1.05rem;opacity:0;animation:fd .8s .6s forwards}
+@keyframes fd{to{opacity:1}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;align-items:stretch}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;opacity:0;transform:translateY(40px);animation:up .85s cubic-bezier(.2,.8,.2,1) forwards;transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:nth-child(1){animation-delay:.3s}.card:nth-child(2){animation-delay:.45s}.card:nth-child(3){animation-delay:.6s}
 @keyframes up{to{opacity:1;transform:none}}
-.card::before{content:"";position:absolute;inset:-2px;background:conic-gradient(from 0deg,transparent,var(--c),transparent 30%);opacity:.0;animation:spin 5s linear infinite;z-index:-1;transition:opacity .3s}
-.card:hover::before{opacity:.9}
-.card::after{content:"";position:absolute;inset:1px;border-radius:23px;background:var(--bg2);z-index:-1;opacity:.92}
-@keyframes spin{to{transform:rotate(360deg)}}
-.card:hover{box-shadow:0 20px 60px -15px var(--c)}
-.c1{--c:var(--pink)}.c2{--c:var(--blue)}.c3{--c:var(--cyan)}
-.pro{border-color:var(--blue)}
-.badge{position:absolute;top:16px;right:16px;font-size:.7rem;font-weight:700;padding:5px 12px;border-radius:99px;background:linear-gradient(90deg,var(--gold),#ff9d2e);color:#2a1800;animation:pulse 2s infinite}
-@keyframes pulse{50%{transform:scale(1.08)}}
-.emoji{font-size:2.2rem;display:inline-block;animation:bob 2.5s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-6px) rotate(8deg)}}
-.card h2{font-size:1.2rem;font-weight:700}
-.desc{color:var(--muted);font-size:.85rem;margin-top:-8px}
-.price{font-size:1rem;color:var(--muted)}
-.price strong{display:block;font-size:2rem;font-weight:800;color:var(--text);line-height:1.2;background:linear-gradient(90deg,var(--c),var(--text));-webkit-background-clip:text;background-clip:text;color:transparent}
-ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:9px;flex:1;font-size:.88rem}
-li{padding-left:26px;position:relative}
-li::before{content:"✓";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:var(--c);color:#fff;font-size:.65rem;display:grid;place-items:center;font-weight:700}
-.btn{display:block;text-align:center;text-decoration:none;color:#fff;font-weight:700;font-size:.95rem;padding:14px;border-radius:14px;background:linear-gradient(120deg,var(--blue),var(--cyan));position:relative;overflow:hidden;transition:transform .2s}
-.btn:hover{transform:scale(1.04)}
-.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);animation:sweep 2.8s infinite}
-@keyframes sweep{to{left:140%}}
-.c1 .btn{background:linear-gradient(120deg,var(--pink),#ff8a5c)}
-footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:40px}
-.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:5;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.5);animation:ring 2s infinite;text-decoration:none;font-size:1.7rem}
-@keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.7)}100%{box-shadow:0 0 0 24px rgba(37,211,102,0)}}
+.card:hover{transform:translateY(-8px)!important;border-color:#4f8cff;box-shadow:0 30px 60px -25px rgba(15,90,245,.7)}
+.card.pro{background:linear-gradient(165deg,#1a6bff,#0a3fc4);border-color:#5b95ff;color:#fff;box-shadow:0 30px 70px -30px rgba(15,90,245,.9)}
+.card.pro .muted,.card.pro .desc,.card.pro .price small{color:rgba(255,255,255,.75)}
+.art{height:178px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 120%,var(--a),transparent 70%)}
+.c1{--a:rgba(255,92,138,.4)}.c2{--a:rgba(255,255,255,.35)}.c3{--a:rgba(39,211,255,.3)}
+.badge{position:absolute;top:14px;right:14px;z-index:3;font-size:.68rem;font-weight:800;letter-spacing:.1em;padding:6px 12px;border-radius:99px;background:var(--hot);color:#1a1400;animation:pu 2.4s ease-in-out infinite}
+@keyframes pu{50%{transform:scale(1.1) rotate(-3deg)}}
+.bd{padding:6px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.bd h2{font-size:1.55rem;font-weight:800;letter-spacing:-.02em}
+.desc{color:var(--muted);font-size:.93rem;margin-top:-6px}
+.price small{display:block;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.price b{font-size:2.5rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+ul{list-style:none;display:flex;flex-direction:column;gap:9px;font-size:.9rem;flex:1;margin:4px 0 8px}
+li{padding-left:27px;position:relative}
+li::before{content:"";position:absolute;left:0;top:2px;width:17px;height:17px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+.pro li::before{background-color:var(--hot);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1400' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;text-decoration:none;font-weight:800;padding:15px;border-radius:15px;background:var(--blue);color:#fff;position:relative;overflow:hidden;transition:transform .2s}
+.btn:hover{transform:scale(1.03)}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sw 3s infinite}
+@keyframes sw{to{left:150%}}
+.pro .btn{background:var(--hot);color:#1a1400}
+.c1 .btn{background:linear-gradient(120deg,#ff4f86,#ff8a4f)}
+footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:34px}
+/* ilustrasi */
+.win{width:200px;height:128px;border-radius:12px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.35);position:relative;overflow:hidden;animation:bob 5s ease-in-out infinite}
+.win .bar{height:15px;background:#e8ecf6;display:flex;gap:4px;align-items:center;padding-left:7px}
+.win .bar i{width:5px;height:5px;border-radius:50%;background:#b7c0d8}
+.ban{margin:7px;height:34px;border-radius:7px;background:linear-gradient(90deg,#0f5af5,#4f8cff,#0f5af5);background-size:200% 100%;animation:sh 3s linear infinite}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 7px}
+.tiles div{height:44px;border-radius:6px;position:relative;background:linear-gradient(135deg,var(--t),#fff0)}
+.tiles div::after{content:"";position:absolute;left:5px;right:14px;bottom:5px;height:4px;border-radius:3px;background:rgba(10,18,48,.35)}
+.tiles div:nth-child(1){--t:#ff9a8b}.tiles div:nth-child(2){--t:#8bd3ff;animation:hp 3s .5s infinite}.tiles div:nth-child(3){--t:#ffd98b}
+@keyframes hp{50%{transform:translateY(-4px)}}
+.cart{position:absolute;right:8px;top:21px;background:var(--hot);color:#1a1400;font-size:9px;font-weight:800;padding:2px 6px;border-radius:9px;animation:pu 2s infinite}
+.phone{width:92px;height:150px;border-radius:18px;border:3px solid rgba(255,255,255,.35);background:linear-gradient(170deg,#ff5c8a,#ff9a5c);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;position:relative;z-index:2;margin-top:18px;animation:bob 4s ease-in-out infinite}
+.phone svg{width:38px;animation:hb 1.2s infinite}
+@keyframes hb{20%{transform:scale(1.25)}40%{transform:scale(1)}60%{transform:scale(1.18)}}
+.phone b{font-size:11px;text-align:center;line-height:1.15}
+.cf{position:absolute;top:-12px;width:7px;height:11px;border-radius:2px;animation:fl 4s linear infinite;z-index:1}
+@keyframes fl{to{transform:translateY(210px) rotate(540deg)}}
+.pf{background:#0e1738;color:#fff}
+.pf .bar{background:#1a2650}
+.pf .me{display:flex;gap:9px;align-items:center;padding:9px}
+.pf .av{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#27d3ff,#0f5af5);flex:none}
+.pf .ln{height:5px;border-radius:3px;background:#3a4a85;margin-bottom:5px}
+.pf .sk{margin:0 9px 6px;height:6px;border-radius:4px;background:#1f2c5e}
+.pf .sk i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#27d3ff,#4f8cff);animation:gr 3.5s ease-in-out infinite alternate}
+.pf .sk:nth-of-type(2) i{animation-delay:.4s}.pf .sk:nth-of-type(3) i{animation-delay:.8s}
+@keyframes gr{from{width:20%}to{width:var(--w)}}
+.car{display:inline-block;width:2px;height:7px;background:#27d3ff;animation:bl 1s steps(1) infinite;vertical-align:middle}
+@keyframes bl{50%{opacity:0}}
+@media (max-width:600px){.wm{font-size:1.35rem}.logo{width:44px;height:44px}.nb span{display:none}.nb{padding:12px}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
 </style>
 </head>
 <body>
-<div class="bg"></div><div class="grid"></div>
-<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-<canvas id="fx"></canvas>
+<div class="grid"></div><div class="glow g1"></div><div class="glow g2"></div><div class="spot" id="sp"></div>
 
-<main>
-  <section class="hero">
-    <div class="logo">
-      <svg viewBox="0 0 100 100" aria-label="Logo TemanWeb">
-        <circle cx="50" cy="50" r="50" fill="#0f5af5"/>
-        <g fill="none" stroke="#fff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M30 41.5H51"/>
-          <path d="M37 45C35 52 35 55 37.5 58.5L41.5 62"/>
-          <path class="w" d="M44 49L50.5 60.5L55.5 50L62 60.5L70.5 44"/>
-        </g>
-      </svg>
-    </div>
-    <h1>TEMANWEB</h1>
-    <p class="tag">Jasa pembuatan website <b>keren, cepat &amp; terjangkau</b>. Pilih paketmu 👇</p>
-  </section>
+<div class="page">
+  <nav>
+    <a class="lg" href="#">
+      <div class="logo">
+        <svg viewBox="0 0 100 100" aria-label="Logo TEMANWEB">
+          <circle class="rg" cx="50" cy="50" r="57" fill="none" stroke="#4f8cff" stroke-width="1.5" stroke-dasharray="3 6"/>
+          <circle cx="50" cy="50" r="50" fill="#0f5af5"/>
+          <g transform="translate(50 52) scale(1.18) translate(-50 -52)" fill="none" stroke="#fff" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M30 41.5H51"/><path class="t" d="M37 45C35 52 35 55 37.5 58.5L41.5 62"/><path class="w" d="M44 49L50.5 60.5L55.5 50L62 60.5L70.5 44"/>
+          </g>
+        </svg>
+      </div>
+      <span class="wm">TEMAN<b>WEB</b></span>
+    </a>
+    <a class="nb" id="wa" target="_blank" rel="noopener"><i></i><span>Chat WhatsApp</span></a>
+  </nav>
+
+  <header class="hd">
+    <h1><span>Pilih paket</span> <em>websitemu</em></h1>
+    <p>Harga jelas, tampilan keren, langsung jadi.</p>
+  </header>
 
   <section class="cards">
     <article class="card c1">
-       <span class="badge">⭐TERLARIS</span>
-      <span class="emoji">💖</span>
-      <h2>Web Ucapan</h2>
-      <p class="desc">Ulang tahun, anniversary, kejutan spesial</p>
-      <div class="price">Mulai dari<strong>Rp50.000</strong></div>
-      <ul>
-        <li>Halaman ucapan romantis &amp; unik</li>
-        <li>Animasi hati, confetti &amp; efek spesial</li>
-        <li>Galeri foto &amp; musik latar</li>
-        <li>Link siap dibagikan</li>
-      </ul>
-      <a class="btn" data-paket="Web Ucapan (mulai Rp50.000)" href="#">Pesan Sekarang</a>
+      <span class="badge">TERLARIS</span>
+      <div class="art">
+        <i class="cf" style="left:12%;background:#ffe14d;animation-delay:0s"></i><i class="cf" style="left:26%;background:#fff;animation-delay:-1.2s"></i><i class="cf" style="left:40%;background:#4f8cff;animation-delay:-2.4s"></i><i class="cf" style="left:62%;background:#ffe14d;animation-delay:-.6s"></i><i class="cf" style="left:76%;background:#ff4f86;animation-delay:-1.8s"></i><i class="cf" style="left:88%;background:#fff;animation-delay:-3s"></i>
+        <div class="phone"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.3 5c2 0 3.6 1.1 5.7 3.3C14.1 6.1 15.7 5 17.7 5 21 5 23.1 8.4 21.6 11.8 19.5 16.4 12 21 12 21z"/></svg><b>Happy<br>Birthday!</b></div>
+      </div>
+      <div class="bd">
+        <h2>Web Ucapan</h2>
+        <p class="desc">Ulang tahun pacar, anniversary, kejutan spesial.</p>
+        <div class="price"><small>Mulai dari</small><b class="amt" data-to="50000">Rp50.000</b></div>
+        <ul><li>Halaman romantis &amp; unik</li><li>Animasi hati &amp; efek spesial</li><li>Galeri foto &amp; musik latar</li><li>Link siap dibagikan</li></ul>
+        <a class="btn" data-paket="Web Ucapan (mulai Rp50.000)" href="#">Pesan Sekarang</a>
+      </div>
     </article>
 
-    <article class="card c2 pro">
-      <span class="emoji">🛍️</span>
-      <h2>Web UMKM / Usaha</h2>
-      <p class="desc">Jualan baju, kuliner, jasa &amp; bisnis lainnya</p>
-      <div class="price">Paket Full Profesional<strong>Rp500.000</strong></div>
-      <ul>
-        <li>Desain profesional &amp; modern</li>
-        <li>Katalog produk + tombol order WhatsApp</li>
-        <li>Responsif di HP &amp; laptop</li>
-        <li>Lokasi, kontak &amp; testimoni</li>
-        <li>SEO dasar agar mudah ditemukan</li>
-      </ul>
-      <a class="btn" data-paket="Web UMKM Pro (Rp500.000)" href="#">Pesan Sekarang</a>
+    <article class="card pro c2">
+      <span class="badge">PRO</span>
+      <div class="art">
+        <div class="win"><div class="bar"><i></i><i></i><i></i></div><span class="cart">Keranjang 3</span><div class="ban"></div><div class="tiles"><div></div><div></div><div></div></div></div>
+      </div>
+      <div class="bd">
+        <h2>Web UMKM / Usaha</h2>
+        <p class="desc">Jualan baju, kuliner, jasa &amp; usaha lainnya. Full profesional.</p>
+        <div class="price"><small>Paket lengkap</small><b class="amt" data-to="500000">Rp500.000</b></div>
+        <ul><li>Desain profesional &amp; modern</li><li>Katalog produk + order WhatsApp</li><li>Responsif di HP &amp; laptop</li><li>Lokasi, kontak &amp; SEO dasar</li></ul>
+        <a class="btn" data-paket="Web UMKM Pro (Rp500.000)" href="#">Pesan Sekarang</a>
+      </div>
     </article>
 
     <article class="card c3">
-      <span class="emoji">🚀</span>
-      <h2>Web Custom</h2>
-      <p class="desc">Personal brand &amp; portofolio</p>
-      <div class="price">Harga<strong>Dibicarakan</strong></div>
-      <ul>
-        <li>Desain 100% sesuai identitasmu</li>
-        <li>Animasi interaktif eksklusif</li>
-        <li>Halaman project, CV &amp; kontak</li>
-        <li>Fitur khusus sesuai kebutuhan</li>
-      </ul>
-      <a class="btn" data-paket="Web Custom Personal Brand/Portofolio" href="#">Diskusi Dulu</a>
+      <div class="art">
+        <div class="win pf"><div class="bar"><i></i><i></i><i></i></div>
+          <div class="me"><div class="av"></div><div style="flex:1"><div class="ln" style="width:70%"></div><div class="ln" style="width:45%;margin:0"></div></div></div>
+          <div class="sk" style="--w:90%"><i></i></div><div class="sk" style="--w:75%"><i></i></div><div class="sk" style="--w:95%"><i></i></div>
+          <div style="padding:2px 9px;font-size:9px;color:#8d9ac8">Portofolio<span class="car"></span></div>
+        </div>
+      </div>
+      <div class="bd">
+        <h2>Web Custom</h2>
+        <p class="desc">Personal brand &amp; portofolio sesuai identitasmu.</p>
+        <div class="price"><small>Harga</small><b>Dibicarakan</b></div>
+        <ul><li>Desain 100% unik untukmu</li><li>Animasi interaktif eksklusif</li><li>Halaman project, CV &amp; kontak</li><li>Fitur khusus sesuai kebutuhan</li></ul>
+        <a class="btn" data-paket="Web Custom Personal Brand/Portofolio" href="#">Diskusi Dulu</a>
+      </div>
     </article>
   </section>
-
-  <footer>© 2026 TEMANWEB · Temanmu bikin website ✨</footer>
-</main>
-
-<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp">💬</a>
+  <footer>© 2026 TEMANWEB · Temanmu bikin website</footer>
+</div>
 
 <script>
-// GANTI nomor WhatsApp kamu di sini (format 62, tanpa + dan tanpa 0 di depan)
-var WA_NUMBER = "6285657269839";
+var WA_NUMBER="6285657269839";
 function link(t){return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t)}
-document.querySelectorAll(".btn").forEach(function(b){
-  b.href=link("Halo TEMANWEB, saya mau pesan paket: "+b.dataset.paket);
-  b.target="_blank"; b.rel="noopener";
-});
+document.querySelectorAll(".btn").forEach(function(b){b.href=link("Halo TEMANWEB, saya mau pesan paket: "+b.dataset.paket);b.target="_blank";b.rel="noopener"});
 document.getElementById("wa").href=link("Halo TEMANWEB, saya mau tanya soal pembuatan website.");
-
-// efek tilt kartu
-document.querySelectorAll(".card").forEach(function(c){
-  c.addEventListener("animationend",function(){c.style.opacity=1;c.style.transform="none"},{once:true});
-  c.addEventListener("mousemove",function(e){
-    var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-    c.style.transform="rotateY("+x*10+"deg) rotateX("+-y*10+"deg) translateY(-6px)";
-  });
-  c.addEventListener("mouseleave",function(){c.style.transform="none"});
+var sp=document.getElementById("sp");
+addEventListener("mousemove",function(e){sp.style.setProperty("--x",e.clientX+"px");sp.style.setProperty("--y",e.clientY+"px")});
+function fmt(n){return "Rp"+n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+document.querySelectorAll(".amt").forEach(function(el){
+  var to=+el.dataset.to,t0=null;
+  function st(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1),e=1-Math.pow(1-p,3);el.textContent=p<1?fmt(Math.round(to*e/1000)*1000):fmt(to);if(p<1)requestAnimationFrame(st)}
+  setTimeout(function(){requestAnimationFrame(st)},600);
 });
-
-// partikel bintang
-var cv=document.getElementById("fx"),cx=cv.getContext("2d"),P=[],W,H;
-function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}
-size();addEventListener("resize",size);
-for(var i=0;i<70;i++)P.push({x:Math.random()*2000,y:Math.random()*2000,r:Math.random()*2+.5,v:Math.random()*.5+.15,a:Math.random()});
-(function loop(){
-  cx.clearRect(0,0,W,H);
-  P.forEach(function(p){
-    p.y-=p.v;p.a+=.02;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
-    cx.beginPath();cx.arc(p.x%W,p.y,p.r,0,6.3);
-    cx.fillStyle="rgba(120,200,255,"+(.3+Math.sin(p.a)*.3)+")";cx.fill();
-  });
-  requestAnimationFrame(loop);
-})();
 </script>
 </body>
 </html>
